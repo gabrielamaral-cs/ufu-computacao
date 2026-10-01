@@ -1,0 +1,8 @@
+--2026-09-14 15:17:36--  https://downloads.haskell.org/~ghc/9.10.3/ghc-9.10.3-x86_64-unknown-mingw32.tar.xz
+Loaded CA certificate '/usr/ssl/certs/ca-bundle.crt'
+Resolving downloads.haskell.org (downloads.haskell.org)... 151.101.249.170, 2a04:4e42:3b::426
+Connecting to downloads.haskell.org (downloads.haskell.org)|151.101.249.170|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 348633152 (332M) [application/x-xz]
+Saving to: ‘C:/ghcup\\cache\\ghc-9.10.3-x86_64-unknown-mingw32.tar.xz.tmp’
+
